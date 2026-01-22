@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "995681392674",
+    "project_id": "vdo12345",
+    "storage_bucket": "vdo12345.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:995681392674:android:b643784bbb7351a5b6d27b",
+        "android_client_info": {
+          "package_name": "com.example.medi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_3dX2TrcP6eQ_R9mmfZOUckiqJMSRcGc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:995681392674:android:453ee64f724e48c1b6d27b",
+        "android_client_info": {
+          "package_name": "com.example.vdo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_3dX2TrcP6eQ_R9mmfZOUckiqJMSRcGc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
